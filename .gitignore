@@ -1,0 +1,35 @@
+
+# --- Secrets: never commit API keys ---
+.env
+.env.*
+*.env
+.env.sh
+.streamlit/secrets.toml
+
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Python cache / build files ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Vector store / local data ---
+faiss_index/
+*.faiss
+*.pkl
+
+# --- Uploaded / test documents (keep PDFs out of the repo) ---
+*.pdf
+
+# --- Editor & OS files ---
+.vscode/
+.idea/
+.DS_Store
+
+
+# Created by venv; see https://docs.python.org/3/library/venv.htm
